@@ -11,11 +11,11 @@
     "README.md"
   ],
   "scripts": {
-    "build": "vue-cli-service build --report",
+    "build": "node init && vue-cli-service build --report",
     "lib": "vue-cli-service build --target lib --name cesiumdrawViewer ./src/cdn.js && node ./release.js",
     "lint": "vue-cli-service lint",
-    "start": "vue-cli-service serve",
-    "release":"node ./release.js"
+    "start": "node init && vue-cli-service serve",
+    "release": "node ./release.js"
   },
   "dependencies": {
     "core-js": "^2.6.5",
